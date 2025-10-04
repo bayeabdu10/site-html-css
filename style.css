@@ -1,0 +1,202 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    overflow-x: hidden;
+    background: linear-gradient(rgba(0, 0, 0, 0.910), rgba(0, 0, 0, 0.910)), url(images/istockphoto-2191837444-1024x1024.jpg);
+    background-size: cover;
+}
+header, section{
+    overflow-x: hidden;
+}
+header{
+    width: 100%;
+    height: 70px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background-color: black;
+}
+.logo{
+    font-size: 22px;
+    font-family: "Fascinate Inline", system-ui ;
+    color: green;
+    margin-left: 5%;
+}
+.menu{
+    margin-right: 5%;
+    display: flex;
+    flex-direction: row;
+}
+.menu hr{
+    width: 20px;
+    border: 0.5px solid white;
+}
+.menu ul{
+    display: flex;
+    flex-direction: row;
+    gap: 5%;
+}
+.menu li{
+    list-style-type: none;
+}
+.menu a{
+    color: white;
+    font-size: 15px;
+    text-decoration: none;
+}
+.hero{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    width: 100%;
+    height: 742px;
+    background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url(images/image-hero.png);
+    background-size: cover;
+}
+.hero h1{
+    font-size: 55px;
+    color: green;
+    animation-name: chgt-couleur;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+@keyframes chgt-couleur{
+    25%{
+        color:green ;
+    }
+    50%{
+        color: yellow;
+    }
+    75%{
+        color: red;
+    }
+}
+.hero-bouton{
+    display: flex;
+    flex-direction: row;
+    gap: 5%;
+}
+.hero-bouton button{
+    padding: 10px 20px;
+    background-color: transparent;
+    border: 1px solid grey;
+    border-radius: 10px;
+    font-size: 25px;
+    color: white;
+    width: 160px;
+}
+.hero-bouton button:hover{
+    background-color: rgb(248, 245, 245, 0.2);
+    transition: ease 0.3s;
+}
+.sec-propos{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    margin-top: 100px ;
+    color: white;
+}
+.left-propos{
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    width: 45%;
+    margin-left: 5%;
+}
+.left-propos h1{
+    font-size: 60px;
+    font-family: "Fascinate Inline", system-ui ;
+}
+.right-propos{
+    width: 400px;
+    height: 400px;
+    margin-right: 5%;
+}
+.right-propos img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.right-propos img:hover{
+    transform: rotateY(40deg);
+    transition: 0.3s ease;
+}
+.sec-services{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-top: 100px;
+    color: white;
+    text-align: center;
+    gap: 50px;
+}
+.sec-services h1{
+    font-size: 60px;
+    font-family: "Fascinate Inline", system-ui ;
+}
+.box-services{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.box-services .box1{
+    width:30%;
+    height: 400px;
+}
+.box1 .services-haut{
+    width: 100%;
+    height: 75%;
+}
+.box1 .services-haut img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.services-bas{
+    width: 100%;
+    height:25% ;
+    background-color: rgb(194, 193, 193);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.services-bas h3{
+    font-size: 25px;
+    color: black;
+}
+footer{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+    margin-top: 100px;
+    background-color: rgb(224, 219, 219);
+}
+.reseaux{
+    display: flex;
+    flex-direction: row;
+}
+.facebook{
+    width: 50px;
+    height: 50px;
+    
+}
+.facebook img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+.adresse{
+    color: black;
+}
